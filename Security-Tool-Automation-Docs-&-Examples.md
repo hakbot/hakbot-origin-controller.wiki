@@ -1,7 +1,7 @@
 Automating the execution of security tools has been simplified and standardized using Hakbot Origin Controller. Regardless of the scanner used, the process of performing the automation is identical. Only minor differences exist in the provider-specific payloads.
 
 ## REST Documentation
-Hakbot Origin Controller leverages Swagger 2.0 to provide API documentation along with an end-user interface that allows users to view API documentation and interact with the API.
+Hakbot Origin Controller leverages Swagger 2.0 to provide API documentation.
 
 * http://{hostname}/{context}/api/swagger.json 
 

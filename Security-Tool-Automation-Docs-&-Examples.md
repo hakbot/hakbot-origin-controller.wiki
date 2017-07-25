@@ -3,8 +3,7 @@ Automating the execution of security tools has been simplified and standardized 
 ## REST Documentation
 Hakbot Origin Controller leverages Swagger 2.0 to provide API documentation along with an end-user interface that allows users to view API documentation and interact with the API.
 
-* The URL for the Swagger definition is: http://{hostname}/{context}/api/swagger.json 
-* The URL for the Swagger UI is: http://{hostname}/{context}/swagger-ui
+* http://{hostname}/{context}/api/swagger.json 
 
 The documentation covers nearly all cases, however, due to minor differences in how each provider and publisher operates, these could not be documented in a standardized way. Therefore, this wiki will provide concrete payload examples for each provider and publisher.
 
